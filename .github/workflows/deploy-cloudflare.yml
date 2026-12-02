@@ -26,7 +26,7 @@ jobs:
         with:
           node-version: '24.22.0'
       - name: Stage site files
-        run: bash scripts/stage-worker-assets.sh
+        run: bash scripts/stage-site-assets.sh
 
       - name: Deploy
         env:
